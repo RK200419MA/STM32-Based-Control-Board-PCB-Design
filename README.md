@@ -24,31 +24,6 @@ This project consists of a custom development/control board built around an **ST
 - Ground plane implementation
 - Design Rule Check (DRC) verified
 
----
-
-## PCB Preview
-
-> Add images of your PCB here.
-
-### 3D View
-
-<p align="center">
-  <img src="images/3d_view.png" width="700">
-</p>
-
-### PCB Layout
-
-<p align="center">
-  <img src="images/pcb_layout.png" width="700">
-</p>
-
-### Schematic
-
-<p align="center">
-  <img src="images/schematic.png" width="700">
-</p>
-
----
 
 ## Hardware Specifications
 
